@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>OliveMed | Medical Equipment, Installation & Maintenance</title>
+  <meta name="description"
+    content="OliveMed supplies, installs and maintains medical equipment for hospitals, clinics and laboratories.">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 56C8 26 28 8 56 8c0 28-18 48-48 48z' fill='%236b8e23'/%3E%3C/svg%3E">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Figtree:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="index">
+
+  <header class="nav">
+    <a class="logo" href="index.html" aria-label="OliveMed home"><svg width="38" height="38" viewBox="0 0 64 64">
+        <path d="M6 58C6 28 26 6 58 6c0 30-20 52-52 52z" fill="#4b6a1f" />
+        <path d="M6 58C22 40 36 28 52 12" stroke="#e6f0d8" stroke-width="3" fill="none" stroke-linecap="round" />
+        <rect x="34" y="30" width="18" height="6" rx="3" fill="#fff" />
+        <rect x="40" y="24" width="6" height="18" rx="3" fill="#fff" />
+      </svg>Olive<b>Med</b></a>
+    <nav id="menu">
+      <a href="index.html" class="on">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="tools"><button id="cartbtn" aria-label="Open cart">Cart<i id="cc">0</i></button><button id="tg"
+        aria-label="Menu" aria-expanded="false">☰</button></div>
+  </header>
+
+  <main id="app">
+    <section class="hero">
+      <div>
+        <h1>Equipment you can rely on at every bedside.</h1>
+        <p class="muted" style="font-size:1.15rem;max-width:50ch">OliveMed supplies, installs and maintains medical
+          equipment for hospitals, clinics and laboratories, and stays on call after handover.</p>
+        <p><a class="btn" href="products.html">Shop equipment</a> <a class="btn alt" href="contact.html">Request a
+            quote</a></p>
+        <div class="stats">
+          <div class="stat"><b data-n="500">500+</b>Equipment delivered</div>
+          <div class="stat"><b data-n="100">100+</b>Facilities served</div>
+          <div class="stat"><b data-n="50">50+</b>Installations</div>
+          <div class="stat"><b>24/7</b>Technical support</div>
+        </div>
+      </div>
+      <div class="art"><svg viewBox="0 0 200 150" role="img" aria-hidden="true">
+          <rect x="30" y="25" width="140" height="90" rx="10" fill="#4b6a1f" />
+          <rect x="38" y="33" width="124" height="74" rx="6" fill="#0f2418" />
+          <path d="M42 75h28l8-26 12 48 10-34 8 12h38" stroke="#9be564" stroke-width="3" fill="none" />
+          <rect x="90" y="115" width="20" height="14" fill="#4b6a1f" />
+          <rect x="70" y="129" width="60" height="6" rx="3" fill="#4b6a1f" />
+        </svg></div>
+    </section>
+    <section class="wrap">
+      <h2>Featured equipment</h2>
+      <div class="grid" id="pg">
+        <article class="card" data-id="0" data-name="Multiparameter Patient Monitor" data-cat="Monitoring"
+          data-brand="Philips" data-price="1850000" data-stock="In stock"
+          data-desc="12.1&quot; touchscreen tracking ECG, SpO₂, NIBP, temperature and respiration with 72-hour trend memory.">
+          <button class="heart" data-h="0" aria-label="Save Multiparameter Patient Monitor">♡</button>
+          <div class="pic" data-q><svg viewBox="0 0 200 150" role="img" aria-hidden="true">
+              <rect x="30" y="25" width="140" height="90" rx="10" fill="#4b6a1f" />
+              <rect x="38" y="33" width="124" height="74" rx="6" fill="#0f2418" />
+              <path d="M42 75h28l8-26 12 48 10-34 8 12h38" stroke="#9be564" stroke-width="3" fill="none" />
+              <rect x="90" y="115" width="20" height="14" fill="#4b6a1f" />
+              <rect x="70" y="129" width="60" height="6" rx="3" fill="#4b6a1f" />
+            </svg></div>
+          <div class="in">
+            <span class="tag">Monitoring · Philips</span>
+            <h3>Multiparameter Patient Monitor</h3>
+            <span class="muted" style="font-size:.9rem">In stock</span>
+            <span class="price">₦1,850,000</span>
+            <div style="display:flex;gap:8px;margin-top:6px"><button class="btn sm" data-a>Add to order</button><button
+                class="btn sm alt" data-q>Details</button></div>
+          </div>
+        </article>
+        <article class="card" data-id="6" data-name="Portable Ultrasound Scanner" data-cat="Imaging"
+          data-brand="Mindray" data-price="5200000" data-stock="In stock"
+          data-desc="Colour Doppler laptop-style scanner with cardiac, abdominal and obstetric presets.">
+          <button class="heart" data-h="6" aria-label="Save Portable Ultrasound Scanner">♡</button>
+          <div class="pic" data-q><svg viewBox="0 0 200 150" role="img" aria-hidden="true">
+              <circle cx="100" cy="72" r="52" fill="none" stroke="#2f7d6b" stroke-width="16" />
+              <circle cx="100" cy="72" r="28" fill="#0f2418" />
+              <rect x="30" y="112" width="140" height="12" rx="6" fill="#fff" stroke="#2f7d6b" stroke-width="3" />
+            </svg></div>
+          <div class="in">
+            <span class="tag">Imaging · Mindray</span>
+            <h3>Portable Ultrasound Scanner</h3>
+            <span class="muted" style="font-size:.9rem">In stock</span>
+            <span class="price">₦5,200,000</span>
+            <div style="display:flex;gap:8px;margin-top:6px"><button class="btn sm" data-a>Add to order</button><button
+                class="btn sm alt" data-q>Details</button></div>
+          </div>
+        </article>
+        <article class="card" data-id="9" data-name="ICU Ventilator" data-cat="ICU" data-brand="Dräger"
+          data-price="8900000" data-stock="In stock"
+          data-desc="Invasive and non-invasive ventilation with lung-protective modes and a 10&quot; display.">
+          <button class="heart" data-h="9" aria-label="Save ICU Ventilator">♡</button>
+          <span class="badge">New</span>
+          <div class="pic" data-q><svg viewBox="0 0 200 150" role="img" aria-hidden="true">
+              <rect x="30" y="25" width="140" height="90" rx="10" fill="#7a8f2a" />
+              <rect x="38" y="33" width="124" height="74" rx="6" fill="#0f2418" />
+              <path d="M42 75h28l8-26 12 48 10-34 8 12h38" stroke="#9be564" stroke-width="3" fill="none" />
+              <rect x="90" y="115" width="20" height="14" fill="#7a8f2a" />
+              <rect x="70" y="129" width="60" height="6" rx="3" fill="#7a8f2a" />
+            </svg></div>
+          <div class="in">
+            <span class="tag">ICU · Dräger</span>
+            <h3>ICU Ventilator</h3>
+            <span class="muted" style="font-size:.9rem">In stock</span>
+            <span class="price">₦8,900,000</span>
+            <div style="display:flex;gap:8px;margin-top:6px"><button class="btn sm" data-a>Add to order</button><button
+                class="btn sm alt" data-q>Details</button></div>
+          </div>
+        </article>
+        <article class="card" data-id="20" data-name="Electrosurgical Unit" data-cat="Surgical" data-brand="Medtronic"
+          data-price="2150000" data-stock="In stock"
+          data-desc="Cut and coag modes with vessel sealing and smoke-evacuation interface.">
+          <button class="heart" data-h="20" aria-label="Save Electrosurgical Unit">♡</button>
+          <div class="pic" data-q><svg viewBox="0 0 200 150" role="img" aria-hidden="true">
+              <rect x="96" y="14" width="8" height="40" fill="#4b6a1f" />
+              <circle cx="100" cy="82" r="42" fill="#4b6a1f" />
+              <circle cx="100" cy="82" r="26" fill="#fff8d6" />
+              <circle cx="100" cy="82" r="10" fill="#fff" />
+            </svg></div>
+          <div class="in">
+            <span class="tag">Surgical · Medtronic</span>
+            <h3>Electrosurgical Unit</h3>
+            <span class="muted" style="font-size:.9rem">In stock</span>
+            <span class="price">₦2,150,000</span>
+            <div style="display:flex;gap:8px;margin-top:6px"><button class="btn sm" data-a>Add to order</button><button
+                class="btn sm alt" data-q>Details</button></div>
+          </div>
+        </article>
+        <article class="card" data-id="23" data-name="Automatic Defibrillator (AED)" data-cat="Emergency"
+          data-brand="Zoll" data-price="1150000" data-stock="On order"
+          data-desc="Voice-guided AED for responders with real-time CPR feedback.">
+          <button class="heart" data-h="23" aria-label="Save Automatic Defibrillator (AED)">♡</button>
+          <span class="badge">New</span>
+          <div class="pic" data-q><svg viewBox="0 0 200 150" role="img" aria-hidden="true">
+              <rect x="36" y="44" width="128" height="84" rx="14" fill="#3f6f58" />
+              <path d="M100 108S68 88 68 70a16 16 0 0 1 32-4 16 16 0 0 1 32 4c0 18-32 38-32 38z" fill="#fff" />
+              <circle cx="52" cy="60" r="6" fill="#fff" />
+            </svg></div>
+          <div class="in">
+            <span class="tag">Emergency · Zoll</span>
+            <h3>Automatic Defibrillator (AED)</h3>
+            <span class="muted" style="font-size:.9rem">On order</span>
+            <span class="price">₦1,150,000</span>
+            <div style="display:flex;gap:8px;margin-top:6px"><button class="btn sm" data-a>Add to order</button><button
+                class="btn sm alt" data-q>Details</button></div>
+          </div>
+        </article>
+        <article class="card" data-id="13" data-name="Hematology Analyzer (5-Part)" data-cat="Laboratory"
+          data-brand="Sysmex" data-price="6700000" data-stock="In stock"
+          data-desc="Reports 26 parameters from 20 µL of blood at up to 60 samples an hour.">
+          <button class="heart" data-h="13" aria-label="Save Hematology Analyzer (5-Part)">♡</button>
+          <div class="pic" data-q><svg viewBox="0 0 200 150" role="img" aria-hidden="true">
+              <rect x="50" y="30" width="18" height="86" rx="9" fill="#fff" stroke="#3f6f58" stroke-width="4" />
+              <rect x="53" y="70" width="12" height="42" rx="6" fill="#3f6f58" opacity=".7" />
+              <rect x="80" y="34" width="18" height="86" rx="9" fill="#fff" stroke="#3f6f58" stroke-width="4" />
+              <rect x="83" y="74" width="12" height="42" rx="6" fill="#3f6f58" opacity=".7" />
+              <rect x="110" y="38" width="18" height="86" rx="9" fill="#fff" stroke="#3f6f58" stroke-width="4" />
+              <rect x="113" y="78" width="12" height="42" rx="6" fill="#3f6f58" opacity=".7" />
+              <rect x="140" y="42" width="18" height="86" rx="9" fill="#fff" stroke="#3f6f58" stroke-width="4" />
+              <rect x="143" y="82" width="12" height="42" rx="6" fill="#3f6f58" opacity=".7" />
+            </svg></div>
+          <div class="in">
+            <span class="tag">Laboratory · Sysmex</span>
+            <h3>Hematology Analyzer (5-Part)</h3>
+            <span class="muted" style="font-size:.9rem">In stock</span>
+            <span class="price">₦6,700,000</span>
+            <div style="display:flex;gap:8px;margin-top:6px"><button class="btn sm" data-a>Add to order</button><button
+                class="btn sm alt" data-q>Details</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap">
+      <h2>Trusted by care teams</h2>
+      <div class="panel" id="tm">
+        <div class="slide">
+          <p style="font-size:1.3rem;font-family:Fraunces,serif">“Our ICU went live a week early and the team was
+            trained the same day.”</p>
+          <p class="muted">Chief Medical Director, Regional Hospital</p>
+        </div>
+        <div class="slide" hidden>
+          <p style="font-size:1.3rem;font-family:Fraunces,serif">“Service response is genuinely same-day. Downtime has
+            dropped sharply.”</p>
+          <p class="muted">Biomedical Engineer, Diagnostic Centre</p>
+        </div>
+        <div class="slide" hidden>
+          <p style="font-size:1.3rem;font-family:Fraunces,serif">“They helped us specify and budget a whole clinic. No
+            surprises at delivery.”</p>
+          <p class="muted">Founder, Private Clinic</p>
+        </div>
+        <div class="chips"><button class="chip on" data-k="0" aria-label="Testimonial 1">1</button><button class="chip"
+            data-k="1" aria-label="Testimonial 2">2</button><button class="chip" data-k="2"
+            aria-label="Testimonial 3">3</button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <b style="color:#fff;font-size:1.2rem">OliveMed</b>
+    <p>Medical equipment sales, installation and maintenance. Demo content: replace products, prices and contact details
+      with your own.</p>
+    <p>© 2026 CastroTech</p>
+  </footer>
+
+  <div class="modal" id="mod">
+    <div class="box"><button class="x" aria-label="Close">×</button>
+      <div id="mbody"></div>
+    </div>
+  </div>
+  <aside class="drawer" id="drawer" aria-label="Cart">
+    <div style="display:flex;justify-content:space-between">
+      <h3>Your order</h3><button class="x" style="position:static" id="dx" aria-label="Close cart">×</button>
+    </div>
+    <div class="items" id="items"></div>
+    <div id="cfoot"></div>
+  </aside>
+  <div class="toast" id="toast"></div>
+
+  <template id="tpl-order">
+    <h2>Place your order</h2>
+    <p class="muted">Frontend demo: your order is saved in this browser only. Connect it to a backend to receive real
+      orders.</p>
+    <form id="of" novalidate>
+      <label>Full name<input name="name" type="text"><span class="err"></span></label>
+      <label>Hospital / organisation<input name="org" type="text"><span class="err"></span></label>
+      <label>Phone<input name="phone" type="tel"><span class="err"></span></label>
+      <label>Delivery address<input name="addr" type="text"><span class="err"></span></label>
+      <label>Notes<textarea name="n" rows="2"></textarea></label>
+      <button class="btn">Confirm order</button>
+    </form>
+  </template>
+  <template id="tpl-quick">
+    <div class="split">
+      <div class="card" style="border:0">
+        <div class="pic" style="height:250px;cursor:default" data-f="pic"></div>
+      </div>
+      <div>
+        <span class="tag" data-f="meta"></span>
+        <h2 data-f="name"></h2>
+        <p data-f="desc"></p>
+        <p class="price" style="font-size:1.6rem"><span data-f="price"></span> <small class="muted"
+            style="font-size:.9rem" data-f="stock"></small></p>
+        <span class="qty"><button id="qm" aria-label="Less">−</button><span id="qn">1</span><button id="qp"
+            aria-label="More">+</button></span>
+        <button class="btn" id="qa">Add to order</button>
+        <p class="muted" style="font-size:.88rem">Prices are demo estimates. Final pricing is confirmed on quotation.
+        </p>
+      </div>
+    </div>
+  </template>
+  <script src="script.js"></script>
+</body>
+
+</html>

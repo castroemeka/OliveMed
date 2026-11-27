@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About | OliveMed</title>
+  <meta name="description" content="Learn about OliveMed: mission, vision, values and company history.">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 56C8 26 28 8 56 8c0 28-18 48-48 48z' fill='%236b8e23'/%3E%3C/svg%3E">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Figtree:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="about">
+
+  <header class="nav">
+    <a class="logo" href="index.html" aria-label="OliveMed home"><svg width="38" height="38" viewBox="0 0 64 64">
+        <path d="M6 58C6 28 26 6 58 6c0 30-20 52-52 52z" fill="#4b6a1f" />
+        <path d="M6 58C22 40 36 28 52 12" stroke="#e6f0d8" stroke-width="3" fill="none" stroke-linecap="round" />
+        <rect x="34" y="30" width="18" height="6" rx="3" fill="#fff" />
+        <rect x="40" y="24" width="6" height="18" rx="3" fill="#fff" />
+      </svg>Olive<b>Med</b></a>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="on">About</a>
+      <a href="products.html">Products</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="tools"><button id="cartbtn" aria-label="Open cart">Cart<i id="cc">0</i></button><button id="tg"
+        aria-label="Menu" aria-expanded="false">☰</button></div>
+  </header>
+
+  <main id="app">
+    <section class="wrap">
+      <h1>About OliveMed</h1>
+      <div class="two">
+        <div>
+          <p>OliveMed began with one idea: hospitals should not have to chase suppliers, installers and repair engineers
+            separately. We bring equipment, installation and maintenance together under one accountable team.</p>
+          <p>Our engineers are trained on the brands we sell, so the person who installs your equipment is the one who
+            answers when you call.</p>
+          <div class="soc"><span class="chip on">ISO 13485 aligned (demo)</span><span class="chip">Certified
+              engineers</span><span class="chip">Original spare parts</span></div>
+        </div>
+        <div class="panel">
+          <h3>Mission</h3>
+          <p>Keep clinical teams equipped, trained and supported.</p>
+          <h3>Vision</h3>
+          <p>The most dependable healthcare technology partner in West Africa.</p>
+          <h3>Values</h3>
+          <p>Accuracy, accountability, patient safety, and plain dealing.</p>
+        </div>
+      </div>
+      <h2 style="margin-top:40px">Our journey</h2>
+      <div class="tl">
+        <div><b>2016</b><br>OliveMed opens with a small consumables supply desk.</div>
+        <div><b>2018</b><br>First full ICU installation and in-house service workshop.</div>
+        <div><b>2021</b><br>Calibration lab accredited; coverage expands to six states.</div>
+        <div><b>2024</b><br>100th healthcare facility supported.</div>
+        <div><b>2026</b><br>Online ordering and 24/7 technical support launched.</div>
+      </div>
+      <p class="muted">Company history is demo content: replace with your own.</p>
+    </section>
+  </main>
+
+  <footer>
+    <b style="color:#fff;font-size:1.2rem">OliveMed</b>
+    <p>Medical equipment sales, installation and maintenance. Demo content: replace products, prices and contact details
+      with your own.</p>
+    <p>© 2026 OliveMed</p>
+  </footer>
+
+  <div class="modal" id="mod">
+    <div class="box"><button class="x" aria-label="Close">×</button>
+      <div id="mbody"></div>
+    </div>
+  </div>
+  <aside class="drawer" id="drawer" aria-label="Cart">
+    <div style="display:flex;justify-content:space-between">
+      <h3>Your order</h3><button class="x" style="position:static" id="dx" aria-label="Close cart">×</button>
+    </div>
+    <div class="items" id="items"></div>
+    <div id="cfoot"></div>
+  </aside>
+  <div class="toast" id="toast"></div>
+
+  <template id="tpl-order">
+    <h2>Place your order</h2>
+    <p class="muted">Frontend demo: your order is saved in this browser only. Connect it to a backend to receive real
+      orders.</p>
+    <form id="of" novalidate>
+      <label>Full name<input name="name" type="text"><span class="err"></span></label>
+      <label>Hospital / organisation<input name="org" type="text"><span class="err"></span></label>
+      <label>Phone<input name="phone" type="tel"><span class="err"></span></label>
+      <label>Delivery address<input name="addr" type="text"><span class="err"></span></label>
+      <label>Notes<textarea name="n" rows="2"></textarea></label>
+      <button class="btn">Confirm order</button>
+    </form>
+  </template>
+  <template id="tpl-quick">
+    <div class="split">
+      <div class="card" style="border:0">
+        <div class="pic" style="height:250px;cursor:default" data-f="pic"></div>
+      </div>
+      <div>
+        <span class="tag" data-f="meta"></span>
+        <h2 data-f="name"></h2>
+        <p data-f="desc"></p>
+        <p class="price" style="font-size:1.6rem"><span data-f="price"></span> <small class="muted"
+            style="font-size:.9rem" data-f="stock"></small></p>
+        <span class="qty"><button id="qm" aria-label="Less">−</button><span id="qn">1</span><button id="qp"
+            aria-label="More">+</button></span>
+        <button class="btn" id="qa">Add to order</button>
+        <p class="muted" style="font-size:.88rem">Prices are demo estimates. Final pricing is confirmed on quotation.
+        </p>
+      </div>
+    </div>
+  </template>
+  <script src="script.js"></script>
+</body>
+
+</html>
